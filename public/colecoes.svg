@@ -1,0 +1,89 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none">
+  <defs>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".63" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feComposite in="noise" in2="SourceGraphic" operator="in" result="grain"/>
+      <feBlend in="grain" in2="SourceGraphic" mode="soft-light"/>
+    </filter>
+    <pattern id="bars" width="13" height="22" patternUnits="userSpaceOnUse">
+      <path stroke="#32232d" d="M1 0v22m3 0V0m7 0v22"/>
+      <path stroke="#32232d" stroke-width="3" d="M7 0v22"/>
+    </pattern>
+    <path id="leaf" d="M0 0Q-36-6-51-51Q-7-42 0 0Z" fill="#42344e"/>
+    <path id="pine" d="M0 0l-5 20 3-2-6 14 4-2-6 15h20L4 30l4 2-6-14 3 2Z"/>
+    <path id="spark" d="M0-21Q1-1 15 0Q1 1 0 21Q-1 1-15 0Q-1-1 0-21Z"/>
+    <clipPath id="frame"><path d="M0 0h190v184H0z"/></clipPath>
+  </defs>
+  <g filter="url(#paper)">
+    <!-- Disco -->
+    <g transform="translate(302 146) rotate(18)">
+      <circle r="130" fill="#252429" stroke="#77737b" stroke-width="1.3"/>
+      <g stroke="#57535d" stroke-width=".8">
+        <circle r="124"/><circle r="121"/><circle r="116"/><circle r="110"/>
+        <circle r="106"/><circle r="103"/><circle r="99"/><circle r="94"/>
+        <circle r="90"/><circle r="82"/><circle r="78"/><circle r="75"/>
+        <circle r="71"/><circle r="66"/><circle r="63"/><circle r="59"/>
+      </g>
+      <path d="M-34-123A128 128 0 0 1 32-124L0 0ZM124 31A128 128 0 0 1 105 73L0 0Z" fill="#e4dcd2" opacity=".09"/>
+      <circle r="51" fill="#dc9176"/>
+      <circle r="45" stroke="#492c31"/>
+      <path d="M-39 7h78M-33 12h66M-27 17h54M-16 32h32" stroke="#492c31"/>
+      <text y="-13" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-style="italic" fill="#382731">lado A</text>
+      <circle r="4" fill="#201f22"/>
+    </g>
+    <!-- Capa de livro -->
+    <g transform="translate(45 81) rotate(-12 100 135)">
+      <rect y="7" width="201" height="268" rx="5" fill="#827087"/>
+      <path d="M7 253h190v18H7z" fill="#eadfc9"/>
+      <rect width="201" height="264" rx="4" fill="#c0aace"/>
+      <path d="M14 0v264M28 19h156v225H28zM28 88h156" stroke="#594561"/>
+      <path d="M7 1v262" stroke="#a48cb2" stroke-width="8"/>
+      <text x="104" y="72" fill="#392b47" text-anchor="middle" font-family="Georgia,serif" font-size="56" font-style="italic">Flora</text>
+      <path d="M107 246Q76 173 134 112M98 200l-41-35m47 0 47-20m-51 73 62-24" stroke="#42344e" stroke-width="3"/>
+      <use href="#leaf" transform="translate(97 201) rotate(-8)"/>
+      <use href="#leaf" transform="translate(102 170) rotate(14) scale(.83)"/>
+      <use href="#leaf" transform="translate(111 147) rotate(76) scale(.75)"/>
+      <use href="#leaf" transform="translate(101 181) rotate(99) scale(.9)"/>
+      <use href="#leaf" transform="translate(99 218) rotate(111)"/>
+      <use href="#leaf" transform="translate(102 235) rotate(-24) scale(.92)"/>
+    </g>
+    <!-- Foto de viagem -->
+    <g transform="translate(225 139) rotate(10 107 116)">
+      <rect width="214" height="231" rx="2" fill="#f2e8d5"/>
+      <g transform="translate(12 12)" clip-path="url(#frame)">
+        <path fill="#a2b4b6" d="M0 0h190v184H0z"/>
+        <circle cx="129" cy="47" r="25" fill="#f7d89b"/>
+        <path fill="#788888" d="M0 90 31 65 49 71 78 35 99 62 109 58 146 89 190 61V141H0Z"/>
+        <path fill="#ebe0c9" d="m40 82 38-47 21 27 10-4 18 16-18-8-8 7-19-15-4 9-6-12-12 21-4-7Z"/>
+        <path fill="#465c5d" d="m0 73 31 15 22-2 54 24 36-15 14 2 33-22v62H0Z"/>
+        <path fill="#789494" d="M0 117h190v67H0z"/>
+        <path stroke="#e7d8b8" d="M93 120h57m-32 4h41m-61 4h35m-8 4h23m-46 11h24m-9-6h23m-8 16h25m-78-20h20m10 17h17"/>
+        <g fill="#263b3c">
+          <path d="M0 93q18 43 111 59L0 166Zm190 27q-30 26-154 64h154Z"/>
+          <use href="#pine" transform="translate(14 45) scale(2)"/>
+          <use href="#pine" transform="translate(37 76) scale(1.5)"/>
+          <use href="#pine" x="55" y="102"/>
+          <use href="#pine" transform="translate(181 51) scale(2.6)"/>
+          <use href="#pine" transform="translate(158 99) scale(1.5)"/>
+          <use href="#pine" x="139" y="120"/>
+        </g>
+      </g>
+    </g>
+    <!-- Ingresso -->
+    <g transform="translate(74 280) rotate(-8 100 46)">
+      <path fill="#e8af83" d="M0 0h213v36a10 10 0 0 0 0 20v36H0V56a10 10 0 0 0 0-20Z"/>
+      <path stroke="#492d31" d="M18 9h177v74H18zM18 57h136"/>
+      <path d="M154 0v92" stroke="#492d31" stroke-dasharray="4 4"/>
+      <g fill="#39272b" text-anchor="middle" font-family="Georgia,serif">
+        <text x="86" y="44" font-size="25" font-weight="bold">CINEMA</text>
+        <text x="86" y="74" font-size="10" letter-spacing="2">SALA 02 • F12</text>
+      </g>
+      <path fill="url(#bars)" transform="translate(186 16) rotate(90)" d="M0 0h60v22H0z"/>
+    </g>
+  </g>
+  <g fill="#dfc5a8">
+    <use href="#spark" x="86" y="32"/>
+    <use href="#spark" x="466" y="119"/>
+    <use href="#spark" transform="translate(483 97) scale(.42)"/>
+  </g>
+</svg>
